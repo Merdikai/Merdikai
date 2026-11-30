@@ -28,7 +28,7 @@
 
   <!-- Left Column: Total Contributions -->
   <g transform="translate(82, 76)">
-    <text x="0" y="0" text-anchor="middle" class="streak-num">950</text>
+    <text x="0" y="0" text-anchor="middle" class="streak-num">951</text>
     <text x="0" y="30" text-anchor="middle" class="streak-title">Total Contributions</text>
     <text x="0" y="48" text-anchor="middle" class="streak-sub">2026 / Last Year</text>
   </g>
