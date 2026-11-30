@@ -121,7 +121,7 @@ const merdekiyos: Developer = {
   &nbsp;
   <img src="https://img.shields.io/badge/Followers-9-16a37c?style=flat-square&labelColor=0d1117" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Contributions-949%2B-16a37c?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Contributions-950%2B-16a37c?style=flat-square&labelColor=0d1117" />
   &nbsp;
   <img src="https://img.shields.io/badge/Pull%20Requests-21-16a37c?style=flat-square&labelColor=0d1117" />
   &nbsp;

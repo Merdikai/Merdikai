@@ -28,7 +28,7 @@
 
   <!-- Left Column: Total Contributions -->
   <g transform="translate(82, 76)">
-    <text x="0" y="0" text-anchor="middle" class="streak-num">949</text>
+    <text x="0" y="0" text-anchor="middle" class="streak-num">950</text>
     <text x="0" y="30" text-anchor="middle" class="streak-title">Total Contributions</text>
     <text x="0" y="48" text-anchor="middle" class="streak-sub">2026 / Last Year</text>
   </g>
@@ -36,7 +36,7 @@
   <!-- Middle Column: Current Streak -->
   <g transform="translate(247, 50)">
     <path class="fire-icon" d="M12 23c6.075 0 11-4.925 11-11 0-4.048-2.189-7.585-5.45-9.524-.436-.26-.988.083-.93.585.414 3.593-1.026 6.079-3.08 7.391C12.355 4.382 9.07 1 9.07 1s-.418 3.962-1.996 6.136C5.556 9.243 4.5 11.233 4.5 13.5 4.5 18.747 7.858 23 12 23z" transform="translate(-12, -16) scale(1)"/>
-    <text x="0" y="42" text-anchor="middle" class="streak-num">7 Days</text>
+    <text x="0" y="42" text-anchor="middle" class="streak-num">1 Days</text>
     <text x="0" y="68" text-anchor="middle" class="streak-title">Contribution Streak</text>
     <text x="0" y="86" text-anchor="middle" class="streak-sub">Current Streak</text>
   </g>
