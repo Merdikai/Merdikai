@@ -107,8 +107,8 @@ const merdekiyos: Developer = {
 | **Backend** | C# · ASP.NET Core · Web API · Entity Framework Core · Clean Architecture · Node.js |
 | **Frontend** | Angular · React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3 |
 | **Mobile** | Flutter · Dart · Cross-Platform App Development |
-| **Databases** | Microsoft SQL Server · PostgreSQL · supabase · MySQL |
-| **Tools & DevOps** | Git · GitHub · Docker · Postman · swagger · Scalar · VS Code · Visual Studio |
+| **Databases** | Microsoft SQL Server · PostgreSQL · Supabase · MySQL |
+| **Tools & DevOps** | Git · GitHub · Docker · Postman · Swagger · Scalar · VS Code · Visual Studio |
 
 </div>
 
@@ -117,9 +117,9 @@ const merdekiyos: Developer = {
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> &nbsp; GitHub Stats
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Repositories-16-16a37c?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Repositories-18-16a37c?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Followers-8-16a37c?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Followers-9-16a37c?style=flat-square&labelColor=0d1117" />
   &nbsp;
   <img src="https://img.shields.io/badge/Contributions-949%2B-16a37c?style=flat-square&labelColor=0d1117" />
   &nbsp;
@@ -132,13 +132,13 @@ const merdekiyos: Developer = {
 
 <div align="center">
 
-<img width="49%" src="assets/stats.svg" />
+<img width="49%" src="assets/stats.svg" alt="Merdi kai's GitHub Stats" />
 &nbsp;
-<img width="49%" src="assets/streak.svg" />
+<img width="49%" src="assets/streak.svg" alt="Merdi kai's Contribution Streak" />
 
 <br/><br/>
 
-<img width="58%" src="assets/languages.svg" />
+<img width="62%" src="assets/languages.svg" alt="Most Used Languages" />
 
 </div>
 
@@ -184,18 +184,14 @@ const merdekiyos: Developer = {
 
 <div align="center">
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                                                                 │
-│   2022  🌱  Started Computer Science — foundational algorithms   │
-│   2023  🚀  Deep into OOP, C#, Web Tech & Relational Databases  │
-│   2024  ⚡  Building full-stack web, mobile apps & Clean Arch    │
-│   2025  💼  PEDS Internship — enterprise software engineering    │
-│   2026  🎓  Computer Science Graduation & Scalable Systems      │
-│   Future 🌟 High-impact systems, cloud solutions & open source   │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
-```
+| Year | Milestone | Focus |
+|:---:|:---|:---|
+| **2022** | 🌱 **Started Computer Science** | Foundational algorithms, logic & problem solving |
+| **2023** | 🚀 **Core Engineering** | OOP, C#, web technologies & relational databases |
+| **2024** | ⚡ **Full-Stack & Mobile** | Scalable web apps, Flutter mobile & Clean Architecture |
+| **2025** | 💼 **PEDS Internship** | Enterprise software engineering & production systems |
+| **2026** | 🎓 **CS Graduation** | Distributed systems, high-performance APIs & cloud |
+| **Future** | 🌟 **Next Chapter** | High-impact systems, cloud architecture & open source |
 
 </div>
 
